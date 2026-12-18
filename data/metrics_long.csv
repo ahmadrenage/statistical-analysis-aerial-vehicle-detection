@@ -1,0 +1,393 @@
+dataset,source_id,table,model,modality,factor,level,vehicle_class,metric,iou,value,note
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,altitude,"[0,120] m",all (11 classes),mAP,0.5,55.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,altitude,"[0,120] m",all (11 classes),mAP,0.5,59.4,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,altitude,"[0,120] m",all (11 classes),mAP,0.5,61.8,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,altitude,"[0,120] m",all (11 classes),mAP,0.5,67,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,altitude,"(120,300] m",all (11 classes),mAP,0.5,41.4,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,altitude,"(120,300] m",all (11 classes),mAP,0.5,47.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,altitude,"(120,300] m",all (11 classes),mAP,0.5,48.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,altitude,"(120,300] m",all (11 classes),mAP,0.5,50.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,angle,"[0,30] deg",all (11 classes),mAP,0.5,51,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,angle,"[0,30] deg",all (11 classes),mAP,0.5,58.2,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,angle,"[0,30] deg",all (11 classes),mAP,0.5,58.5,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,angle,"[0,30] deg",all (11 classes),mAP,0.5,60.4,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,angle,"(30,75] deg",all (11 classes),mAP,0.5,43.1,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,angle,"(30,75] deg",all (11 classes),mAP,0.5,51.7,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,angle,"(30,75] deg",all (11 classes),mAP,0.5,55,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,angle,"(30,75] deg",all (11 classes),mAP,0.5,57.2,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,time,Morning,all (11 classes),mAP,0.5,43.9,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,time,Morning,all (11 classes),mAP,0.5,53.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,time,Morning,all (11 classes),mAP,0.5,55.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,time,Morning,all (11 classes),mAP,0.5,58.9,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,time,Afternoon,all (11 classes),mAP,0.5,53.8,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,time,Afternoon,all (11 classes),mAP,0.5,60,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,time,Afternoon,all (11 classes),mAP,0.5,62.7,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,time,Afternoon,all (11 classes),mAP,0.5,66.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,time,Night,all (11 classes),mAP,0.5,31.2,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,time,Night,all (11 classes),mAP,0.5,38.2,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,time,Night,all (11 classes),mAP,0.5,35.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,time,Night,all (11 classes),mAP,0.5,41.7,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,weather,Cloudy,all (11 classes),mAP,0.5,54.8,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,weather,Cloudy,all (11 classes),mAP,0.5,62.1,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,weather,Cloudy,all (11 classes),mAP,0.5,69.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,weather,Cloudy,all (11 classes),mAP,0.5,71.2,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,weather,Foggy,all (11 classes),mAP,0.5,28.8,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,weather,Foggy,all (11 classes),mAP,0.5,30.9,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,weather,Foggy,all (11 classes),mAP,0.5,33.2,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,weather,Foggy,all (11 classes),mAP,0.5,32.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,weather,Snowy,all (11 classes),mAP,0.5,38.2,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,weather,Snowy,all (11 classes),mAP,0.5,48.4,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,weather,Snowy,all (11 classes),mAP,0.5,50.1,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,weather,Snowy,all (11 classes),mAP,0.5,53.4,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,weather,Sunny,all (11 classes),mAP,0.5,48.7,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,weather,Sunny,all (11 classes),mAP,0.5,54.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,weather,Sunny,all (11 classes),mAP,0.5,57.1,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,weather,Sunny,all (11 classes),mAP,0.5,60.1,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,weather,Night,all (11 classes),mAP,0.5,32.5,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,weather,Night,all (11 classes),mAP,0.5,38,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,weather,Night,all (11 classes),mAP,0.5,35.4,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,weather,Night,all (11 classes),mAP,0.5,41.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,illumination,Normal,all (11 classes),mAP,0.5,49.8,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,illumination,Normal,all (11 classes),mAP,0.5,55,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,illumination,Normal,all (11 classes),mAP,0.5,56.9,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,illumination,Normal,all (11 classes),mAP,0.5,60.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,illumination,Dim,all (11 classes),mAP,0.5,52.5,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,illumination,Dim,all (11 classes),mAP,0.5,59.8,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,illumination,Dim,all (11 classes),mAP,0.5,67.5,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,illumination,Dim,all (11 classes),mAP,0.5,67.7,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,illumination,Near Night,all (11 classes),mAP,0.5,41.5,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,illumination,Near Night,all (11 classes),mAP,0.5,44.8,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,illumination,Near Night,all (11 classes),mAP,0.5,47.5,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,illumination,Near Night,all (11 classes),mAP,0.5,48.1,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,illumination,Night,all (11 classes),mAP,0.5,31.5,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,illumination,Night,all (11 classes),mAP,0.5,37.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,illumination,Night,all (11 classes),mAP,0.5,34.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,illumination,Night,all (11 classes),mAP,0.5,40,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,scenario,Construction site,all (11 classes),mAP,0.5,41,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,scenario,Construction site,all (11 classes),mAP,0.5,42.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,scenario,Construction site,all (11 classes),mAP,0.5,47.2,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,scenario,Construction site,all (11 classes),mAP,0.5,49,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,scenario,Factory,all (11 classes),mAP,0.5,17.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,scenario,Factory,all (11 classes),mAP,0.5,23,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,scenario,Factory,all (11 classes),mAP,0.5,22.4,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,scenario,Factory,all (11 classes),mAP,0.5,23,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,scenario,Neighborhood,all (11 classes),mAP,0.5,33.7,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,scenario,Neighborhood,all (11 classes),mAP,0.5,34.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,scenario,Neighborhood,all (11 classes),mAP,0.5,31.9,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,scenario,Neighborhood,all (11 classes),mAP,0.5,35.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,scenario,Parking lot,all (11 classes),mAP,0.5,31.9,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,scenario,Parking lot,all (11 classes),mAP,0.5,39.5,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,scenario,Parking lot,all (11 classes),mAP,0.5,38,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,scenario,Parking lot,all (11 classes),mAP,0.5,40.8,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,CALNet,RGB+IR,scenario,Road,all (11 classes),mAP,0.5,49.6,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,OAFA,RGB+IR,scenario,Road,all (11 classes),mAP,0.5,57,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,YOLOrs,RGB+IR,scenario,Road,all (11 classes),mAP,0.5,59.3,mAP over 11 classes incl. excavator/crane
+ATR-UMOD,S2,Table 3,PCDF,RGB+IR,scenario,Road,all (11 classes),mAP,0.5,62.3,mAP over 11 classes incl. excavator/crane
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,30m_30deg,all,AP50,0.5,39.13,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,30m_30deg,all,AP75,0.75,14.32,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,30m_90deg,all,AP50,0.5,39.77,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,30m_90deg,all,AP75,0.75,14.86,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,60m_30deg,all,AP50,0.5,39.58,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,60m_30deg,all,AP75,0.75,14.55,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,60m_90deg,all,AP50,0.5,45.05,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,60m_90deg,all,AP75,0.75,19.51,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,100m_30deg,all,AP50,0.5,32.72,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,100m_30deg,all,AP75,0.75,11.13,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,100m_90deg,all,AP50,0.5,44.56,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated Faster R-CNN,RGB,altitude_angle,100m_90deg,all,AP75,0.75,20.77,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,30m_30deg,all,AP50,0.5,38.69,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,30m_30deg,all,AP75,0.75,15.97,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,30m_90deg,all,AP50,0.5,39.54,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,30m_90deg,all,AP75,0.75,19.92,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,60m_30deg,all,AP50,0.5,39.09,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,60m_30deg,all,AP75,0.75,17.31,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,60m_90deg,all,AP50,0.5,45.37,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,60m_90deg,all,AP75,0.75,23.68,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,100m_30deg,all,AP50,0.5,31.59,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,100m_30deg,all,AP75,0.75,13.03,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,100m_90deg,all,AP50,0.5,44.13,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RetinaNet,RGB,altitude_angle,100m_90deg,all,AP75,0.75,24.47,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,30m_30deg,all,AP50,0.5,30.12,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,30m_30deg,all,AP75,0.75,12.26,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,30m_90deg,all,AP50,0.5,29.78,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,30m_90deg,all,AP75,0.75,12.68,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,60m_30deg,all,AP50,0.5,29.89,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,60m_30deg,all,AP75,0.75,11.77,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,60m_90deg,all,AP50,0.5,36.41,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,60m_90deg,all,AP75,0.75,16.17,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,100m_30deg,all,AP50,0.5,24.65,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,100m_30deg,all,AP75,0.75,9.54,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,100m_90deg,all,AP50,0.5,33.01,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated RepPoints,RGB,altitude_angle,100m_90deg,all,AP75,0.75,15.38,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,30m_30deg,all,AP50,0.5,40.62,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,30m_30deg,all,AP75,0.75,18.46,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,30m_90deg,all,AP50,0.5,44.73,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,30m_90deg,all,AP75,0.75,22.67,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,60m_30deg,all,AP50,0.5,41.12,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,60m_30deg,all,AP75,0.75,17.73,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,60m_90deg,all,AP50,0.5,48.67,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,60m_90deg,all,AP75,0.75,25.26,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,100m_30deg,all,AP50,0.5,34.67,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,100m_30deg,all,AP75,0.75,13.46,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,100m_90deg,all,AP50,0.5,47.12,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,RoI Transformer,RGB,altitude_angle,100m_90deg,all,AP75,0.75,26.53,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,30m_30deg,all,AP50,0.5,38.99,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,30m_30deg,all,AP75,0.75,16.48,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,30m_90deg,all,AP50,0.5,41.28,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,30m_90deg,all,AP75,0.75,18.95,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,60m_30deg,all,AP50,0.5,38.09,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,60m_30deg,all,AP75,0.75,16.58,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,60m_90deg,all,AP50,0.5,45.28,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,60m_90deg,all,AP75,0.75,21.71,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,100m_30deg,all,AP50,0.5,31.52,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,100m_30deg,all,AP75,0.75,12.21,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,100m_90deg,all,AP50,0.5,43.59,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,CSL,RGB,altitude_angle,100m_90deg,all,AP75,0.75,23.15,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,30m_30deg,all,AP50,0.5,40.19,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,30m_30deg,all,AP75,0.75,17.58,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,30m_90deg,all,AP50,0.5,40.18,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,30m_90deg,all,AP75,0.75,18.77,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,60m_30deg,all,AP50,0.5,40.42,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,60m_30deg,all,AP75,0.75,17.78,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,60m_90deg,all,AP50,0.5,48.39,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,60m_90deg,all,AP75,0.75,24.71,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,100m_30deg,all,AP50,0.5,34.67,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,100m_30deg,all,AP75,0.75,14.05,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,100m_90deg,all,AP50,0.5,48.98,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Rotated ATSS,RGB,altitude_angle,100m_90deg,all,AP75,0.75,28.46,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,30m_30deg,all,AP50,0.5,39,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,30m_30deg,all,AP75,0.75,13.77,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,30m_90deg,all,AP50,0.5,40.46,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,30m_90deg,all,AP75,0.75,16.73,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,60m_30deg,all,AP50,0.5,40.5,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,60m_30deg,all,AP75,0.75,15.67,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,60m_90deg,all,AP50,0.5,46.76,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,60m_90deg,all,AP75,0.75,19.59,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,100m_30deg,all,AP50,0.5,34.18,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,100m_30deg,all,AP75,0.75,11.38,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,100m_90deg,all,AP50,0.5,45.95,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Gliding Vertex,RGB,altitude_angle,100m_90deg,all,AP75,0.75,23.06,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,30m_30deg,all,AP50,0.5,39.18,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,30m_30deg,all,AP75,0.75,17.53,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,30m_90deg,all,AP50,0.5,44.03,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,30m_90deg,all,AP75,0.75,18.3,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,60m_30deg,all,AP50,0.5,40.85,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,60m_30deg,all,AP75,0.75,18.56,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,60m_90deg,all,AP50,0.5,48.57,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,60m_90deg,all,AP75,0.75,24.38,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,100m_30deg,all,AP50,0.5,35.18,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,100m_30deg,all,AP75,0.75,12.95,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,100m_90deg,all,AP50,0.5,46.99,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented R-CNN,RGB,altitude_angle,100m_90deg,all,AP75,0.75,26.26,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,30m_30deg,all,AP50,0.5,37.99,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,30m_30deg,all,AP75,0.75,17.32,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,30m_90deg,all,AP50,0.5,41.57,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,30m_90deg,all,AP75,0.75,23.01,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,60m_30deg,all,AP50,0.5,38.41,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,60m_30deg,all,AP75,0.75,17.91,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,60m_90deg,all,AP50,0.5,46.23,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,60m_90deg,all,AP75,0.75,24.49,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,100m_30deg,all,AP50,0.5,32.71,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,100m_30deg,all,AP75,0.75,13.98,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,100m_90deg,all,AP50,0.5,43.16,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,GWD,RGB,altitude_angle,100m_90deg,all,AP75,0.75,24.33,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,30m_30deg,all,AP50,0.5,38.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,30m_30deg,all,AP75,0.75,16.78,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,30m_90deg,all,AP50,0.5,40.96,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,30m_90deg,all,AP75,0.75,18.65,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,60m_30deg,all,AP50,0.5,39.33,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,60m_30deg,all,AP75,0.75,17.34,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,60m_90deg,all,AP50,0.5,45.46,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,60m_90deg,all,AP75,0.75,24.19,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,100m_30deg,all,AP50,0.5,32.91,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,100m_30deg,all,AP75,0.75,13.19,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,100m_90deg,all,AP50,0.5,42.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KLD,RGB,altitude_angle,100m_90deg,all,AP75,0.75,22.48,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,30m_30deg,all,AP50,0.5,35.95,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,30m_30deg,all,AP75,0.75,10.03,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,30m_90deg,all,AP50,0.5,41,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,30m_90deg,all,AP75,0.75,16.69,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,60m_30deg,all,AP50,0.5,36.38,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,60m_30deg,all,AP75,0.75,10.52,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,60m_90deg,all,AP50,0.5,40.06,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,60m_90deg,all,AP75,0.75,11.99,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,100m_30deg,all,AP50,0.5,31.42,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,100m_30deg,all,AP75,0.75,8.17,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,100m_90deg,all,AP50,0.5,40.19,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,S2ANet,RGB,altitude_angle,100m_90deg,all,AP75,0.75,13.27,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,30m_30deg,all,AP50,0.5,37.93,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,30m_30deg,all,AP75,0.75,14.26,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,30m_90deg,all,AP50,0.5,39.2,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,30m_90deg,all,AP75,0.75,15.92,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,60m_30deg,all,AP50,0.5,38.25,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,60m_30deg,all,AP75,0.75,14.4,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,60m_90deg,all,AP50,0.5,45.92,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,60m_90deg,all,AP75,0.75,20.19,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,100m_30deg,all,AP50,0.5,32.41,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,100m_30deg,all,AP75,0.75,11.82,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,100m_90deg,all,AP50,0.5,45.13,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,R3Det,RGB,altitude_angle,100m_90deg,all,AP75,0.75,24.29,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,30m_30deg,all,AP50,0.5,41.65,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,30m_30deg,all,AP75,0.75,19.19,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,30m_90deg,all,AP50,0.5,49.99,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,30m_90deg,all,AP75,0.75,24.38,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,60m_30deg,all,AP50,0.5,41.49,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,60m_30deg,all,AP75,0.75,18.61,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,60m_90deg,all,AP50,0.5,48.77,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,60m_90deg,all,AP75,0.75,26.19,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,100m_30deg,all,AP50,0.5,35.56,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,100m_30deg,all,AP75,0.75,14.01,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,100m_90deg,all,AP50,0.5,49.12,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,ReDet,RGB,altitude_angle,100m_90deg,all,AP75,0.75,27.85,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,30m_30deg,all,AP50,0.5,42.92,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,30m_30deg,all,AP75,0.75,18.97,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,30m_90deg,all,AP50,0.5,44.36,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,30m_90deg,all,AP75,0.75,22.69,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,60m_30deg,all,AP50,0.5,42.92,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,60m_30deg,all,AP75,0.75,17.89,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,60m_90deg,all,AP50,0.5,48.42,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,60m_90deg,all,AP75,0.75,24.33,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,100m_30deg,all,AP50,0.5,37.75,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,100m_30deg,all,AP75,0.75,15.41,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,100m_90deg,all,AP50,0.5,47.49,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,Oriented RepPoints,RGB,altitude_angle,100m_90deg,all,AP75,0.75,26.66,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,30m_30deg,all,AP50,0.5,38.26,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,30m_30deg,all,AP75,0.75,16.55,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,30m_90deg,all,AP50,0.5,39.81,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,30m_90deg,all,AP75,0.75,18.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,60m_30deg,all,AP50,0.5,38.62,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,60m_30deg,all,AP75,0.75,17.49,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,60m_90deg,all,AP50,0.5,45.23,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,60m_90deg,all,AP75,0.75,21.79,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,100m_30deg,all,AP50,0.5,31.82,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,100m_30deg,all,AP75,0.75,13.15,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,100m_90deg,all,AP50,0.5,43.62,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,KFIoU,RGB,altitude_angle,100m_90deg,all,AP75,0.75,22.58,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,30m_30deg,all,AP50,0.5,37.9,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,30m_30deg,all,AP75,0.75,10.8,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,30m_90deg,all,AP50,0.5,50.2,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,30m_90deg,all,AP75,0.75,14.9,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,60m_30deg,all,AP50,0.5,34,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,60m_30deg,all,AP75,0.75,8.4,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,60m_90deg,all,AP50,0.5,40.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,60m_90deg,all,AP75,0.75,13.8,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,100m_30deg,all,AP50,0.5,28.3,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,100m_30deg,all,AP75,0.75,6.2,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,100m_90deg,all,AP50,0.5,37.4,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox,RGB,altitude_angle,100m_90deg,all,AP75,0.75,11.3,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,30m_30deg,all,AP50,0.5,40.77,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,30m_30deg,all,AP75,0.75,16.37,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,30m_90deg,all,AP50,0.5,44.43,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,30m_90deg,all,AP75,0.75,20.76,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,60m_30deg,all,AP50,0.5,41.23,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,60m_30deg,all,AP75,0.75,16.77,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,60m_90deg,all,AP50,0.5,46.86,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,60m_90deg,all,AP75,0.75,22.98,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,100m_30deg,all,AP50,0.5,35.21,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,100m_30deg,all,AP75,0.75,13.61,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,100m_90deg,all,AP50,0.5,46.72,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DCFL,RGB,altitude_angle,100m_90deg,all,AP75,0.75,25.15,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,30m_30deg,all,AP50,0.5,39.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,30m_30deg,all,AP75,0.75,17.5,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,30m_90deg,all,AP50,0.5,44.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,30m_90deg,all,AP75,0.75,24,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,60m_30deg,all,AP50,0.5,37.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,60m_30deg,all,AP75,0.75,16.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,60m_90deg,all,AP50,0.5,45.8,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,60m_90deg,all,AP75,0.75,25.4,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,100m_30deg,all,AP50,0.5,28.9,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,100m_30deg,all,AP75,0.75,11.9,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,100m_90deg,all,AP50,0.5,42.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,PSC,RGB,altitude_angle,100m_90deg,all,AP75,0.75,24.4,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,30m_30deg,all,AP50,0.5,43.87,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,30m_30deg,all,AP75,0.75,19.75,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,30m_90deg,all,AP50,0.5,55.71,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,30m_90deg,all,AP75,0.75,32.38,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,60m_30deg,all,AP50,0.5,43.86,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,60m_30deg,all,AP75,0.75,19.34,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,60m_90deg,all,AP50,0.5,51.82,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,60m_90deg,all,AP75,0.75,27.17,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,100m_30deg,all,AP50,0.5,38.63,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,100m_30deg,all,AP75,0.75,16.45,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,100m_90deg,all,AP50,0.5,51.31,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,LSKNet,RGB,altitude_angle,100m_90deg,all,AP75,0.75,28.23,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,30m_30deg,all,AP50,0.5,38.9,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,30m_30deg,all,AP75,0.75,13.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,30m_90deg,all,AP50,0.5,48.6,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,30m_90deg,all,AP75,0.75,14.3,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,60m_30deg,all,AP50,0.5,36,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,60m_30deg,all,AP75,0.75,9.9,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,60m_90deg,all,AP50,0.5,46.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,60m_90deg,all,AP75,0.75,16.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,100m_30deg,all,AP50,0.5,29.4,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,100m_30deg,all,AP75,0.75,7.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,100m_90deg,all,AP50,0.5,43.8,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,H2RBox-v2,RGB,altitude_angle,100m_90deg,all,AP75,0.75,15,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,30m_30deg,all,AP50,0.5,40.61,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,30m_30deg,all,AP75,0.75,18.02,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,30m_90deg,all,AP50,0.5,47.03,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,30m_90deg,all,AP75,0.75,23.4,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,60m_30deg,all,AP50,0.5,39.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,60m_30deg,all,AP75,0.75,18.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,60m_90deg,all,AP50,0.5,46.03,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,60m_90deg,all,AP75,0.75,24.7,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,100m_30deg,all,AP50,0.5,32.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,100m_30deg,all,AP75,0.75,12.2,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,100m_90deg,all,AP50,0.5,43.4,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,OrientFormer,RGB,altitude_angle,100m_90deg,all,AP75,0.75,27.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,30m_30deg,all,AP50,0.5,38.6,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,30m_30deg,all,AP75,0.75,17.2,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,30m_90deg,all,AP50,0.5,45.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,30m_90deg,all,AP75,0.75,22.3,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,60m_30deg,all,AP50,0.5,37.1,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,60m_30deg,all,AP75,0.75,16.2,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,60m_90deg,all,AP50,0.5,44.5,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,60m_90deg,all,AP75,0.75,23.9,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,100m_30deg,all,AP50,0.5,30.6,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,100m_30deg,all,AP75,0.75,11.4,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,100m_90deg,all,AP50,0.5,42.9,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+CODrone,S1,Table VI,DeCoupleNet,RGB,altitude_angle,100m_90deg,all,AP75,0.75,23.6,oriented boxes; all 12 classes; paper labels 100 m as '90m' in Table III
+AMVD,S3,Table V,RT-DETR,RGB,class,car,car,AP,0.5,95.2,
+AMVD,S3,Table V,RT-DETR,RGB,class,bus,bus,AP,0.5,89.7,
+AMVD,S3,Table V,RT-DETR,RGB,class,truck,truck,AP,0.5,83.4,
+AMVD,S3,Table V,RT-DETR,RGB,class,all,all,mAP,0.5,89.4,
+AMVD,S3,Table V,YOLOv5 (m),RGB,class,car,car,AP,0.5,97.6,
+AMVD,S3,Table V,YOLOv5 (m),RGB,class,bus,bus,AP,0.5,93.2,
+AMVD,S3,Table V,YOLOv5 (m),RGB,class,truck,truck,AP,0.5,93.1,
+AMVD,S3,Table V,YOLOv5 (m),RGB,class,all,all,mAP,0.5,94.6,
+AMVD,S3,Table V,YOLOv7,RGB,class,car,car,AP,0.5,96.9,
+AMVD,S3,Table V,YOLOv7,RGB,class,bus,bus,AP,0.5,93,
+AMVD,S3,Table V,YOLOv7,RGB,class,truck,truck,AP,0.5,92.6,
+AMVD,S3,Table V,YOLOv7,RGB,class,all,all,mAP,0.5,94.2,
+AMVD,S3,Table V,YOLOv8 (m),RGB,class,car,car,AP,0.5,96.6,
+AMVD,S3,Table V,YOLOv8 (m),RGB,class,bus,bus,AP,0.5,92.3,
+AMVD,S3,Table V,YOLOv8 (m),RGB,class,truck,truck,AP,0.5,92.3,
+AMVD,S3,Table V,YOLOv8 (m),RGB,class,all,all,mAP,0.5,93.7,
+AMVD,S3,Table V,YOLOv9 (c),RGB,class,car,car,AP,0.5,97.5,
+AMVD,S3,Table V,YOLOv9 (c),RGB,class,bus,bus,AP,0.5,95.5,
+AMVD,S3,Table V,YOLOv9 (c),RGB,class,truck,truck,AP,0.5,93.4,
+AMVD,S3,Table V,YOLOv9 (c),RGB,class,all,all,mAP,0.5,95.5,
+AMVD,S3,Table V,YOLOv10 (n),RGB,class,car,car,AP,0.5,94.6,
+AMVD,S3,Table V,YOLOv10 (n),RGB,class,bus,bus,AP,0.5,89.8,
+AMVD,S3,Table V,YOLOv10 (n),RGB,class,truck,truck,AP,0.5,87.5,
+AMVD,S3,Table V,YOLOv10 (n),RGB,class,all,all,mAP,0.5,90.6,
+AMVD,S3,Table V,YOLOv10 (m),RGB,class,car,car,AP,0.5,95.8,
+AMVD,S3,Table V,YOLOv10 (m),RGB,class,bus,bus,AP,0.5,93.6,
+AMVD,S3,Table V,YOLOv10 (m),RGB,class,truck,truck,AP,0.5,91.7,
+AMVD,S3,Table V,YOLOv10 (m),RGB,class,all,all,mAP,0.5,93.7,
+AMVD,S3,Table V,YOLOv11 (n),RGB,class,car,car,AP,0.5,96.9,
+AMVD,S3,Table V,YOLOv11 (n),RGB,class,bus,bus,AP,0.5,94.1,
+AMVD,S3,Table V,YOLOv11 (n),RGB,class,truck,truck,AP,0.5,91,
+AMVD,S3,Table V,YOLOv11 (n),RGB,class,all,all,mAP,0.5,94,
+AMVD,S3,Table V,YOLOv11 (m),RGB,class,car,car,AP,0.5,97.7,
+AMVD,S3,Table V,YOLOv11 (m),RGB,class,bus,bus,AP,0.5,94.3,
+AMVD,S3,Table V,YOLOv11 (m),RGB,class,truck,truck,AP,0.5,94.3,
+AMVD,S3,Table V,YOLOv11 (m),RGB,class,all,all,mAP,0.5,95.1,
+AMVD,S3,Table V,YOLOv12 (m),RGB,class,car,car,AP,0.5,97.6,
+AMVD,S3,Table V,YOLOv12 (m),RGB,class,bus,bus,AP,0.5,93.4,
+AMVD,S3,Table V,YOLOv12 (m),RGB,class,truck,truck,AP,0.5,92.8,
+AMVD,S3,Table V,YOLOv12 (m),RGB,class,all,all,mAP,0.5,94.6,
+AMVD,S3,Table V,YOLOv26 (m),RGB,class,car,car,AP,0.5,98.5,
+AMVD,S3,Table V,YOLOv26 (m),RGB,class,bus,bus,AP,0.5,94.4,
+AMVD,S3,Table V,YOLOv26 (m),RGB,class,truck,truck,AP,0.5,94.2,
+AMVD,S3,Table V,YOLOv26 (m),RGB,class,all,all,mAP,0.5,95.7,

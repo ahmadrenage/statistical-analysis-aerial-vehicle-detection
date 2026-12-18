@@ -1,0 +1,8 @@
+dataset,description,conditions_available,published_metrics,decision,source_id
+CODrone,"10,004 drone images, 12 classes, oriented boxes",altitude 30/60/100 m x angle 30/90 deg,"AP50/AP75, 22 detectors","CHOSEN (H1, H2)",S1
+ATR-UMOD,"13,353 RGB-infrared pairs, 11 classes","weather, time, altitude, angle, illumination","mAP@0.5, 4 methods","CHOSEN (H3, H4)",S2
+AMVD,"roads in Cyprus, 150-250 m",car / bus / truck,"AP@0.5, 11 detectors",CHOSEN (H5),S3
+DroneVehicle,"28,439 RGB-infrared pairs","RGB vs infrared, 5 classes","AP, 7 detectors","found, not used",S4
+UEMM-Air,synthetic UAV images,large/medium/small vehicles,"AP, 3 detectors","found, not used",S5
+HIT-UAV,"2,898 infrared images",no numeric condition slices,"per-class AP, 4 detectors","found, not used",S6
+Nordic Vehicle Dataset,"fixed-wing UAV, snowy scenes",described only,overall mAP only,"found, not used",S7

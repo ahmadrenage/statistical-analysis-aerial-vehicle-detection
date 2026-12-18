@@ -1,0 +1,28 @@
+term,coef
+intercept,38.58439393939396
+model[CSL] vs Rotated Faster R-CNN,-0.3433333333333475
+model[DCFL] vs Rotated Faster R-CNN,2.4016666666666495
+model[DeCoupleNet] vs Rotated Faster R-CNN,-0.3350000000000063
+model[GWD] vs Rotated Faster R-CNN,-0.12333333333334912
+model[Gliding Vertex] vs Rotated Faster R-CNN,1.0066666666666508
+model[H2RBox] vs Rotated Faster R-CNN,-2.1516666666666735
+model[H2RBox-v2] vs Rotated Faster R-CNN,0.3316666666666556
+model[KFIoU] vs Rotated Faster R-CNN,-0.5750000000000133
+model[KLD] vs Rotated Faster R-CNN,-0.12500000000001288
+model[LSKNet] vs Rotated Faster R-CNN,7.398333333333318
+model[OrientFormer] vs Rotated Faster R-CNN,1.3433333333333208
+model[Oriented R-CNN] vs Rotated Faster R-CNN,2.3316666666666555
+model[Oriented RepPoints] vs Rotated Faster R-CNN,3.8416666666666544
+model[PSC] vs Rotated Faster R-CNN,-0.31833333333334235
+model[R3Det] vs Rotated Faster R-CNN,-0.32833333333334624
+model[ReDet] vs Rotated Faster R-CNN,4.294999999999989
+model[RoI Transformer] vs Rotated Faster R-CNN,2.6866666666666568
+model[Rotated ATSS] vs Rotated Faster R-CNN,2.003333333333317
+model[Rotated RepPoints] vs Rotated Faster R-CNN,-9.491666666666678
+model[Rotated RetinaNet] vs Rotated Faster R-CNN,-0.40000000000001135
+model[S2ANet] vs Rotated Faster R-CNN,-2.635000000000013
+altitude[100 m] vs 30 m,-6.48954545454542
+altitude[60 m] vs 30 m,-0.2609090909091397
+angle[90 deg] vs 30 deg,4.216363636363624
+altitude[100 m] x angle[90 deg],7.468636363636382
+altitude[60 m] x angle[90 deg],2.6868181818181474

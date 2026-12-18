@@ -1,0 +1,69 @@
+Linear regression describes the benchmark scores. Condition coefficients are in percentage points.
+Each OLS model includes a separate baseline for each detector. R2 describes fit to these data.
+See hypotheses_summary.txt for the tests that pair scores by detector.
+--- OLS codrone_additive, 132 rows from 22 detectors, R2=0.825, adjusted R2=0.786
+Reference levels: model=Rotated Faster R-CNN, altitude=30 m, angle=30 deg
+                   term   coef
+              intercept 36.892
+altitude[100 m] vs 30 m -2.755
+ altitude[60 m] vs 30 m  1.083
+angle[90 deg] vs 30 deg  7.602
+
+--- OLS codrone_interaction, 132 rows from 22 detectors, R2=0.899, adjusted R2=0.874
+Reference levels: model=Rotated Faster R-CNN, altitude=30 m, angle=30 deg
+                           term   coef
+                      intercept 38.584
+        altitude[100 m] vs 30 m -6.490
+         altitude[60 m] vs 30 m -0.261
+        angle[90 deg] vs 30 deg  4.216
+altitude[100 m] x angle[90 deg]  7.469
+ altitude[60 m] x angle[90 deg]  2.687
+
+From 30 m to 100 m, mean AP50 changed by -6.49 pp at 30 degrees and +0.98 pp at 90 degrees. The interaction model describes this difference.
+
+--- OLS atrumod_weather, 16 rows from 4 detectors, R2=0.977, adjusted R2=0.962
+Reference levels: model=CALNet, level=Sunny
+                  term    coef
+             intercept  48.138
+level[Cloudy] vs Sunny   9.300
+ level[Foggy] vs Sunny -23.750
+ level[Snowy] vs Sunny  -7.600
+
+--- OLS atrumod_time, 12 rows from 4 detectors, R2=0.987, adjusted R2=0.977
+Reference levels: model=CALNet, level=Afternoon
+                       term    coef
+                  intercept  53.567
+level[Morning] vs Afternoon  -7.700
+  level[Night] vs Afternoon -24.100
+
+--- OLS amvd_class, 33 rows from 11 detectors, R2=0.891, adjusted R2=0.825
+Reference levels: model=RT-DETR, vehicle_class=car
+                       term   coef
+                  intercept 92.470
+  vehicle_class[bus] vs car -3.782
+vehicle_class[truck] vs car -5.327
+
+--- Supplementary ridge regression, CODrone AP50 (lambda = 0 gives the OLS fit)
+ lambda_  altitude[100 m] vs 30 m  altitude[60 m] vs 30 m  angle[90 deg] vs 30 deg  detector_effect_sd
+     0.0                   -2.755                   1.082                    7.602               3.094
+     0.5                   -2.706                   1.089                    7.488               2.855
+     2.0                   -2.571                   1.099                    7.167               2.319
+     5.0                   -2.347                   1.099                    6.601               1.687
+    10.0                   -2.061                   1.066                    5.834               1.160
+    20.0                   -1.673                   0.965                    4.733               0.714
+
+--- Supplementary quantile regression, CODrone AP50 ~ altitude + angle
+95% percentile intervals from 500 bootstrap samples of whole detectors (seed 2026). Each sampled detector contributes all six scores.
+ quantile                   term  coef  boot_se  ci_low  ci_high
+     0.25              intercept 34.61    1.523  32.749   37.900
+     0.25  altitude 60 m vs 30 m  3.48    1.629  -0.800    4.870
+     0.25 altitude 100 m vs 30 m -2.51    1.589  -6.331   -0.794
+     0.25     angle 90 vs 30 deg  6.96    0.944   5.029    8.490
+     0.50              intercept 38.26    0.441  37.868   39.000
+     0.50  altitude 60 m vs 30 m  0.36    0.716  -1.000    1.810
+     0.50 altitude 100 m vs 30 m -3.05    0.786  -5.415   -2.065
+     0.50     angle 90 vs 30 deg  7.48    0.584   6.370    8.710
+     0.75              intercept 39.70    0.739  38.795   41.650
+     0.75  altitude 60 m vs 30 m  0.72    0.745  -1.220    1.720
+     0.75 altitude 100 m vs 30 m -3.29    1.041  -5.055   -1.250
+     0.75     angle 90 vs 30 deg  8.15    0.698   6.678    9.375

@@ -1,0 +1,8 @@
+term,coef
+intercept,48.137500000000045
+model[OAFA] vs CALNet,6.374999999999984
+model[PCDF] vs CALNet,11.699999999999992
+model[YOLOrs] vs CALNet,9.874999999999996
+level[Cloudy] vs Sunny,9.300000000000033
+level[Foggy] vs Sunny,-23.749999999999982
+level[Snowy] vs Sunny,-7.599999999999992

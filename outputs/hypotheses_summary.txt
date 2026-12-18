@@ -1,0 +1,46 @@
+PRIMARY TESTS (alpha = 0.05, Holm over 5 tests)
+n counts detectors. Each detector contributes scores in every condition being compared.
+H3 uses four meteorological levels. H4 handles time of day using the published time rows.
+H5 uses 99,999 shuffles and seed 2026. Its smallest reportable raw p is 1e-05.
+The tests describe patterns in the benchmark tables. Condition groups can also differ in scene or object mix.
+
+H1  CODrone, Wilcoxon signed-rank, two-sided
+    H0: The paired altitude differences are centered at zero.
+    H1: AP50 differs between 30 m and 100 m.
+    n=22  statistic=13.000  p=4.2e-05  p_holm=0.00016
+    rank-biserial r=-0.897. 100 m minus 30 m, averaged over angles: -2.76 pp.
+    Decision: reject H0.
+
+H2  CODrone, Wilcoxon signed-rank, two-sided
+    H0: The paired angle differences are centered at zero.
+    H1: AP50 differs between the two camera angles.
+    n=22  statistic=0.000  p=4.01e-05  p_holm=0.00016
+    rank-biserial r=1.000. 90 degrees minus 30 degrees, averaged over altitudes: +7.60 pp.
+    Decision: reject H0.
+
+H3  ATR-UMOD, Friedman, exact permutation p
+    H0: Weather labels are exchangeable within a detector.
+    H1: At least one of the four weather levels differs in mAP.
+    n=4  statistic=12.000  p=7.23e-05  p_holm=0.00016
+    Kendall W=1.000. mean of sunny/cloudy minus mean of foggy/snowy (descriptive): +20.32 pp.
+    Decision: reject H0.
+
+H4  ATR-UMOD, Page trend, exact permutation p
+    H0: Time labels are exchangeable within a detector.
+    H1: mAP tends to increase from night to morning to afternoon.
+    n=4  statistic=56.000  p=0.000772  p_holm=0.000772
+    fraction of detectors in predicted order=1.000. afternoon minus night: +24.10 pp.
+    Decision: reject H0.
+
+H5  AMVD, Friedman, Monte Carlo permutation p
+    H0: Vehicle class labels are exchangeable within a detector.
+    H1: At least one vehicle class differs in AP.
+    n=11  statistic=21.143  p=1e-05  p_holm=5e-05
+    Kendall W=0.961. car minus truck (descriptive): +5.33 pp.
+    Decision: reject H0.
+
+H5 follow-up comparisons (paired Wilcoxon, Holm over 3 comparisons)
+           pair  median_diff_pp        p  p_holm
+  car minus bus             4.1 0.000977 0.00293
+car minus truck             4.3 0.000977 0.00293
+bus minus truck             0.6  0.00391 0.00391

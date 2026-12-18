@@ -1,0 +1,4 @@
+pair,median_diff_pp,p,p_holm
+car minus bus,4.1,0.0009765625,0.0029296875
+car minus truck,4.3,0.0009765625,0.0029296875
+bus minus truck,0.6,0.00390625,0.00390625

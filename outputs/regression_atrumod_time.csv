@@ -1,0 +1,7 @@
+term,coef
+intercept,53.56666666666669
+model[OAFA] vs CALNet,7.63333333333334
+model[PCDF] vs CALNet,12.666666666666671
+model[YOLOrs] vs CALNet,8.23333333333334
+level[Morning] vs Afternoon,-7.699999999999989
+level[Night] vs Afternoon,-24.099999999999994

@@ -1,0 +1,15 @@
+check,row,reported,computed,abs_diff,status,note
+AMVD: reported mAP = mean of 3 classes,RT-DETR,89.4,89.43,0.033,OK,
+AMVD: reported mAP = mean of 3 classes,YOLOv10 (m),93.7,93.7,0.0,OK,
+AMVD: reported mAP = mean of 3 classes,YOLOv10 (n),90.6,90.63,0.033,OK,
+AMVD: reported mAP = mean of 3 classes,YOLOv11 (m),95.1,95.43,0.333,CHECK PAPER,Reported mAP 95.1 differs from the class mean 95.43 beyond one-decimal rounding.
+AMVD: reported mAP = mean of 3 classes,YOLOv11 (n),94.0,94.0,0.0,OK,
+AMVD: reported mAP = mean of 3 classes,YOLOv12 (m),94.6,94.6,0.0,OK,
+AMVD: reported mAP = mean of 3 classes,YOLOv26 (m),95.7,95.7,0.0,OK,
+AMVD: reported mAP = mean of 3 classes,YOLOv5 (m),94.6,94.63,0.033,OK,
+AMVD: reported mAP = mean of 3 classes,YOLOv7,94.2,94.17,0.033,OK,
+AMVD: reported mAP = mean of 3 classes,YOLOv8 (m),93.7,93.73,0.033,OK,
+AMVD: reported mAP = mean of 3 classes,YOLOv9 (c),95.5,95.47,0.033,OK,
+AMVD: complete matched detector profiles,all,11.0,11.0,0.0,OK,
+ATR-UMOD: complete matched detector profiles,all,4.0,4.0,0.0,OK,
+CODrone: complete matched detector profiles,all,22.0,22.0,0.0,OK,

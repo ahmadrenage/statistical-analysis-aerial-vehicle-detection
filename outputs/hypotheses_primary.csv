@@ -1,0 +1,6 @@
+id,dataset,test,contrast,n,statistic,p,effect_name,effect,mean_diff,p_holm,decision
+H1,CODrone,"Wilcoxon signed-rank, two-sided","100 m minus 30 m, averaged over angles",22,13.0,4.1961669921875e-05,rank-biserial r,-0.8972332015810277,-2.755227272727273,0.00016021087962999125,reject H0
+H2,CODrone,"Wilcoxon signed-rank, two-sided","90 degrees minus 30 degrees, averaged over altitudes",22,0.0,4.0052719907497814e-05,rank-biserial r,1.0,7.601515151818179,0.00016021087962999125,reject H0
+H3,ATR-UMOD,"Friedman, exact permutation p",mean of sunny/cloudy minus mean of foggy/snowy (descriptive),4,12.0,7.233796296296296e-05,Kendall W,1.0,20.325,0.00016021087962999125,reject H0
+H4,ATR-UMOD,"Page trend, exact permutation p",afternoon minus night,4,56.0,0.0007716049382716049,fraction of detectors in predicted order,1.0,24.099999999999998,0.0007716049382716049,reject H0
+H5,AMVD,"Friedman, Monte Carlo permutation p",car minus truck (descriptive),11,21.142857142857146,1e-05,Kendall W,0.9610389610389611,5.327272727272727,5e-05,reject H0
